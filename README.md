@@ -43,7 +43,7 @@ python run.py --synthetic          # offline pipeline check on synthetic prices 
 7. **Model**: softmax regression trained with gradient descent (L2 strength 0.001, optional class weights).
 8. **Evaluate**: accuracy, macro-F1, per-class precision and recall, confusion matrix, against majority-class, persistence and scikit-learn.
 
-## How the model works (in plain words)
+## How the model works
 
 The code is in `regime/softmax.py`. The model has five steps.
 
